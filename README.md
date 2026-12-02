@@ -1,0 +1,2 @@
+# firtsb-training
+untuk belajar
