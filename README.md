@@ -1,1 +1,1 @@
-# firts-training
+# first-training
