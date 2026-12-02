@@ -1,1 +1,1 @@
-# firtsb-training
+# firts-training
